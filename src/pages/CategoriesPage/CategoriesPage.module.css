@@ -1,0 +1,78 @@
+.categories {
+  width: 97%;
+  max-width: 1440px;
+  margin: 0 auto;
+  margin-top: 60px;
+  padding-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.categorieCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-weight: 500;
+  font-size: 16px;
+  color: #282828;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.3s ease;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  background: white;
+  height: 280px;
+}
+
+.categorieCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.categorieCard .img {
+  width: 100%;
+  height: 200px;
+  border-radius: 12px 12px 0 0;
+  overflow: hidden;
+}
+
+.categorieCard .img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.categorieCard:hover .img img {
+  transform: scale(1.05);
+}
+
+.categorieCard .title {
+  padding: 15px 10px;
+  text-align: center;
+  width: 100%;
+  background: white;
+  border-radius: 0 0 12px 12px;
+  font-size: 16px;
+  line-height: 1.3;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loadingContainer,
+.errorContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  font-size: 18px;
+  color: #666;
+}

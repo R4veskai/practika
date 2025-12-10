@@ -1,0 +1,105 @@
+.category {
+    width: 97%;
+    margin: 0 auto;
+}
+
+.sort{
+    margin-top: 40px;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    column-gap: 40px;
+}
+
+.sort p{
+    font-size: 20px;
+    font-weight: 600;
+    padding: 5px 0;
+}
+
+.sort .filterPrice,
+.sort .filterDiscount,
+.sort .sorted{
+    display: flex;
+    height: 36px;
+    column-gap: 16px;
+}
+
+.sort button {
+    width: 140px;
+    height: 36px;
+    color: #282828;
+    border-radius: 6px;
+    padding: 5px 10px;
+    border: 1px solid #DDDDDD;
+    background: white;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.sort button:hover {
+    background: #f8f9fa;
+    border-color: #339933;
+    color: #339933;
+    transform: translateY(-1px);
+}
+
+.sort button:active {
+    transform: translateY(0);
+    background: #e8f5e8;
+}
+
+.filterPrice input{
+    width: 80px;
+    color: black;
+    border-radius: 5px;
+    padding: 8px 16px;
+    border: 1px solid #DDDDDD;
+}
+
+.filterDiscount input{
+    width: 20px;
+    height: 20px;
+    margin-top: 8px;
+}
+
+.sorted select{
+    width: 146px;
+    border-radius: 5px;
+    padding: 8px 16px;
+    border: 1px solid #DDDDDD;
+}
+
+.productsList {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 24%);
+    row-gap: 30px;
+    justify-content: space-between;
+}
+
+.productsInfo {
+    margin: 20px 0;
+    font-size: 16px;
+    color: #666;
+}
+
+.loading,
+.error,
+.noProducts {
+    text-align: center;
+    padding: 40px;
+    font-size: 18px;
+    color: #666;
+}
+
+.noProducts button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #339933;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
